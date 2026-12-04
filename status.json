@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T07:38:36.617115Z",
+  "generated_at": "2026-12-04T11:27:47.893188Z",
   "ttl_seconds": 3600,
   "health": {
     "heart_rate": {
@@ -8,17 +8,17 @@
       "sampled_at": "2026-11-03T04:40:00Z"
     },
     "steps": {
-      "value": 660,
-      "sampled_at": "2026-12-04T05:46:00Z",
+      "value": 8123,
+      "sampled_at": "2026-12-04T11:06:00Z",
       "date": "2026-12-04"
     }
   },
   "computers": {
     "mac": {
       "device": "mac",
-      "app": "",
-      "activity": "away",
-      "sampled_at": "2026-12-04T07:38:14.256969Z"
+      "app": "QQ",
+      "activity": "using",
+      "sampled_at": "2026-12-04T11:27:26.757806Z"
     }
   },
   "manual": null
