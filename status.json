@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T07:43:18.762661Z",
+  "generated_at": "2026-12-07T07:53:32.155606Z",
   "ttl_seconds": 3600,
   "health": {
     "heart_rate": {
@@ -18,7 +18,7 @@
       "device": "mac",
       "app": "QQ",
       "activity": "using",
-      "sampled_at": "2026-12-07T07:42:56.262935Z"
+      "sampled_at": "2026-12-07T07:52:58.802335Z"
     }
   },
   "manual": null
