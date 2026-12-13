@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-13T18:11:09.665749Z",
+  "generated_at": "2026-12-13T18:21:22.567777Z",
   "ttl_seconds": 3600,
   "health": {
     "heart_rate": {
@@ -18,7 +18,7 @@
       "device": "mac",
       "app": "",
       "activity": "away",
-      "sampled_at": "2026-12-13T18:10:52.886699Z"
+      "sampled_at": "2026-12-13T18:20:54.154605Z"
     }
   },
   "manual": null
