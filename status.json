@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T17:38:58.050324Z",
+  "generated_at": "2026-12-13T00:35:15.548931Z",
   "ttl_seconds": 3600,
   "health": {
     "heart_rate": {
@@ -8,9 +8,9 @@
       "sampled_at": "2026-11-03T04:40:00Z"
     },
     "steps": {
-      "value": 2694,
-      "sampled_at": "2026-12-12T06:53:00Z",
-      "date": "2026-12-12"
+      "value": 69,
+      "sampled_at": "2026-12-12T18:23:00Z",
+      "date": "2026-12-13"
     }
   },
   "computers": {
