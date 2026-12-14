@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-14T09:50:08.729676Z",
+  "generated_at": "2026-12-14T10:00:09.632359Z",
   "ttl_seconds": 3600,
   "health": {
     "heart_rate": {
@@ -18,7 +18,7 @@
       "device": "mac",
       "app": "Safari浏览器",
       "activity": "using",
-      "sampled_at": "2026-12-14T09:49:48.178432Z"
+      "sampled_at": "2026-12-14T09:59:49.562784Z"
     }
   },
   "manual": null
