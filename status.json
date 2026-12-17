@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T03:56:44.610352Z",
+  "generated_at": "2026-12-17T04:06:46.275891Z",
   "ttl_seconds": 3600,
   "health": {
     "heart_rate": {
@@ -18,7 +18,7 @@
       "device": "mac",
       "app": "网易云音乐",
       "activity": "using",
-      "sampled_at": "2026-12-17T03:56:27.042531Z"
+      "sampled_at": "2026-12-17T04:06:28.672067Z"
     }
   },
   "manual": null
