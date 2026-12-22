@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T01:04:49.703395Z",
+  "generated_at": "2026-12-22T01:14:49.486557Z",
   "ttl_seconds": 3600,
   "health": {
     "heart_rate": {
@@ -16,9 +16,9 @@
   "computers": {
     "mac": {
       "device": "mac",
-      "app": "",
-      "activity": "away",
-      "sampled_at": "2026-12-22T01:04:22.684563Z"
+      "app": "ChatGPT",
+      "activity": "using",
+      "sampled_at": "2026-12-22T01:14:23.973897Z"
     }
   },
   "manual": null
