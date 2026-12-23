@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T06:36:51.945729Z",
+  "generated_at": "2026-12-23T06:46:56.715033Z",
   "ttl_seconds": 3600,
   "health": {
     "heart_rate": {
@@ -16,9 +16,9 @@
   "computers": {
     "mac": {
       "device": "mac",
-      "app": "访达",
+      "app": "WPS Office",
       "activity": "using",
-      "sampled_at": "2026-12-23T06:36:25.523564Z"
+      "sampled_at": "2026-12-23T06:46:27.110693Z"
     }
   },
   "manual": null
