@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-28T00:55:58.263647Z",
+  "generated_at": "2026-12-28T01:05:58.407684Z",
   "ttl_seconds": 3600,
   "health": {
     "heart_rate": {
@@ -8,17 +8,17 @@
       "sampled_at": "2026-11-03T04:40:00Z"
     },
     "steps": {
-      "value": 10,
-      "sampled_at": "2026-12-27T21:12:00Z",
+      "value": 34,
+      "sampled_at": "2026-12-28T00:10:00Z",
       "date": "2026-12-28"
     }
   },
   "computers": {
     "mac": {
       "device": "mac",
-      "app": "",
-      "activity": "away",
-      "sampled_at": "2026-12-28T00:55:31.648271Z"
+      "app": "ChatGPT",
+      "activity": "using",
+      "sampled_at": "2026-12-28T01:05:32.585010Z"
     }
   },
   "manual": null
