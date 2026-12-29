@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-29T08:25:54.414126Z",
+  "generated_at": "2026-12-29T08:35:53.911994Z",
   "ttl_seconds": 3600,
   "health": {
     "heart_rate": {
@@ -16,9 +16,9 @@
   "computers": {
     "mac": {
       "device": "mac",
-      "app": "Antigravity",
-      "activity": "using",
-      "sampled_at": "2026-12-29T08:25:29.542991Z"
+      "app": "",
+      "activity": "away",
+      "sampled_at": "2026-12-29T08:35:30.605962Z"
     }
   },
   "manual": null
