@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-30T07:29:09.638330Z",
+  "generated_at": "2026-12-30T07:38:58.877242Z",
   "ttl_seconds": 3600,
   "health": {
     "heart_rate": {
@@ -8,8 +8,8 @@
       "sampled_at": "2026-11-03T04:40:00Z"
     },
     "steps": {
-      "value": 5256,
-      "sampled_at": "2026-12-30T07:17:00Z",
+      "value": 5863,
+      "sampled_at": "2026-12-30T07:31:00Z",
       "date": "2026-12-30"
     }
   },
@@ -18,7 +18,7 @@
       "device": "mac",
       "app": "",
       "activity": "away",
-      "sampled_at": "2026-12-30T07:28:33.776736Z"
+      "sampled_at": "2026-12-30T07:38:35.177779Z"
     }
   },
   "manual": null
